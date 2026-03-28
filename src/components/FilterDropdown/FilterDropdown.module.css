@@ -1,0 +1,45 @@
+.button {
+  display: flex;
+  justify-content: space-between;
+  border-radius: 14px;
+  padding: 16px 18px;
+  width: 226px;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 111%;
+  color: #fbfbfb;
+  margin-bottom: 8px;
+}
+
+.dropdown {
+  border-radius: 14px;
+  width: 226px;
+  box-shadow: 0 20px 69px 0 rgba(0, 0, 0, 0.07);
+  background: #fff;
+  padding: 14px 18px;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 111%;
+  color: rgba(17, 16, 28, 0.3);
+  cursor: pointer;
+  position: fixed;
+  z-index: 99;
+    display: flex;
+    flex-direction: column;
+  gap: 12px;
+  margin: 0;
+}
+
+.dropdown > li > button {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+
+}
+
+.dropdown > li > button:hover {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 111%;
+  color: #11101c;
+}

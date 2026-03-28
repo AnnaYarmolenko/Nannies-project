@@ -1,0 +1,190 @@
+.container {
+  display: flex;
+  padding: 24px;
+  gap: 24px;
+  background: #fbfbfb;
+  border-radius: 24px;
+}
+
+.avatarContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border: 2px solid rgba(9, 87, 195, 0.2);
+  align-items: center;
+  border-radius: 30px;
+  width: 120px;
+  height: 120px;
+  position: relative;
+}
+
+.avatar {
+  border-radius: 15px;
+  width: 96px;
+  height: 96px;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+  background: #38cd3e;
+  z-index: 20;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+
+.nannyInfoContainer {
+  flex: 1;
+}
+.descContainer {
+  display: flex;
+  flex: 1;
+  margin-bottom: 24px;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.nanny {
+  font-weight: 500;
+  line-height: 150%;
+  color: #8a8a89;
+  margin-bottom: 8px;
+}
+
+.name {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 100%;
+  color: #11101c;
+}
+
+.infoContainer {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 500;
+  line-height: 150%;
+  color: #11101c;
+  gap: 48px;
+}
+
+.info {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+}
+
+.map {
+  margin-right: 8px;
+}
+
+.price {
+  color: #38cd3e;
+}
+
+.list {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.list li {
+  font-weight: 500;
+  line-height: 150%;
+  color: #8a8a89;
+  display: flex;
+  gap: 4px;
+
+  border-radius: 24px;
+  padding: 8px 16px;
+  background: #f3f3f3;
+  align-items: center;
+}
+
+li span {
+  color: #11101c;
+}
+
+.about {
+  font-weight: 400;
+  line-height: 125%;
+  color: rgba(17, 16, 28, 0.5);
+  margin-bottom: 14px;
+}
+
+.button {
+  padding: 0;
+}
+
+.readMore {
+  font-weight: 500;
+  line-height: 150%;
+  text-decoration: underline;
+  text-decoration-skip-ink: none;
+  color: #11101c;
+}
+
+.reviewItem {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  margin-top: 48px;
+  margin-bottom: 48px;
+}
+
+.reviewerContainer {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.avatarReviewer {
+  border-radius: 100px;
+  width: 44px;
+  height: 44px;
+  background: rgba(9, 87, 195, 0.2);
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+
+.letter {
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 100%;
+  color: #0957c3;
+}
+
+.reviewer {
+  font-weight: 500;
+  line-height: 125%;
+  color: #11101c;
+  margin-bottom: 4px;
+}
+
+.ratingContainer {
+  display: flex;
+  align-items: center;
+}
+
+.rating {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 129%;
+  color: #11101c;
+  margin-left: 8px;
+}
+
+.comment {
+  font-weight: 400;
+  line-height: 125%;
+  color: rgba(17, 16, 28, 0.5);
+}
+
+.appointmentButton {
+  display: block;
+}

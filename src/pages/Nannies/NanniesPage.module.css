@@ -1,0 +1,35 @@
+.section {
+  padding: 64px 128px 100px 128px;
+}
+
+.filters {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 129%;
+  color: #8a8a89;
+  margin-bottom: 8px;
+}
+
+.select {
+  border-radius: 14px;
+  padding: 14px 18px 14px 18px;
+  width: 226px;
+  height: 48px;
+  background: #0957c3;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 111%;
+  color: #fbfbfb;
+  margin-bottom: 32px;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  margin-bottom: 64px;
+}
+
+.buttonContainer {
+  text-align: center;
+}

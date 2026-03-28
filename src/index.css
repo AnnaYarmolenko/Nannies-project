@@ -1,0 +1,56 @@
+:root {
+  --font-main: Arial, Helvetica, sans-serif;
+}
+
+body {
+  font-family: var(--font-main);
+  font-size: 16px;
+  line-height: 150%;
+  color: #8a8a89;
+}
+
+button {
+  font-family: inherit;
+  font-size: inherit;
+  line-height: inherit;
+  color: inherit;
+}
+
+input {
+  font-family: inherit;
+  font-size: inherit;
+  line-height: inherit;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin: 0;
+}
+
+a {
+  text-decoration: none;
+}
+
+html {
+  box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+}
+
+ul{
+  padding: 0;
+}
+
+li{
+  list-style: none;
+}
+

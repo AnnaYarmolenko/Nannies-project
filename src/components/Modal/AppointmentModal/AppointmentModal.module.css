@@ -1,0 +1,125 @@
+.title {
+  font-weight: 500;
+  font-size: 40px;
+  line-height: 120%;
+  letter-spacing: -0.02em;
+  color: #11101c;
+  margin-bottom: 20px;
+  max-width: 400px;
+}
+
+.text {
+  font-weight: 400;
+  line-height: 125%;
+  color: rgba(17, 16, 28, 0.5);
+  margin-bottom: 40px;
+}
+
+.nannyContainer {
+  display: flex;
+  gap: 14px;
+  margin-bottom: 40px;
+}
+
+.avatar {
+  border-radius: 15px;
+  width: 44px;
+  height: 44px;
+}
+
+.nannyInfo {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.nanny {
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 133%;
+  color: #8a8a89;
+}
+
+.nannyName {
+  font-weight: 500;
+  line-height: 150%;
+  color: #11101c;
+}
+
+.inputs {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 40px;
+}
+
+.inputContainer {
+  display: flex;
+  column-gap: 8px;
+  width: 100%;
+}
+
+.field {
+  height: 76px;
+}
+
+.inputContainer > div {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.input {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+}
+
+input {
+  font-weight: 400;
+  line-height: 125%;
+  color: #11101c;
+  border: 1px solid rgba(17, 16, 28, 0.1);
+  border-radius: 12px;
+  padding: 16px 18px;
+  width: 100%;
+  height: 52px;
+  box-sizing: border-box;
+  outline: none;
+}
+
+input::placeholder {
+  font-weight: 400;
+  line-height: 125%;
+  color: rgba(17, 16, 28, 0.5);
+  font-size: 16px;
+}
+
+textarea {
+  border: 1px solid rgba(17, 16, 28, 0.1);
+  border-radius: 12px;
+  padding: 16px 18px;
+  width: 100%;
+  height: 116px;
+  box-sizing: border-box;
+  outline: none;
+  resize: none;
+  font-family: inherit;
+  font-size: inherit;
+}
+
+textarea::placeholder {
+  font-weight: 400;
+  line-height: 125%;
+  color: rgba(17, 16, 28, 0.5);
+}
+
+.error {
+  font-weight: 400;
+  line-height: 125%;
+  color: rgba(219, 31, 7);
+  margin-top: 4px;
+}
+
+.button {
+  width: 100%;
+}

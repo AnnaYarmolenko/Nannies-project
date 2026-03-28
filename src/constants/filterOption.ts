@@ -1,0 +1,1 @@
+export type FilterOption = "A to Z" | "Z to A" | "Less than 17$" | "Greater than 17$" | "Popular" | "Not popular" | "Show all";

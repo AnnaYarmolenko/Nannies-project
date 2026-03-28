@@ -1,0 +1,101 @@
+.header {
+  padding: 24px 128px;
+  border-bottom: 1px solid #e5e5e5;
+  background: #0957c3;
+  height: 88px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+}
+
+.header.home .container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header.default .container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header.home .navContainer {
+  display: flex;
+  align-items: center;
+  gap: 92px;
+}
+
+.header.default .navContainer {
+  display: contents;
+}
+
+.nav {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  flex: 1;
+}
+
+.header.default .nav {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.link {
+  text-decoration: none;
+  font-weight: 400;
+  line-height: 125%;
+  letter-spacing: -0.01em;
+  color: #fbfbfb;
+}
+
+.logo {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 117%;
+  letter-spacing: -0.02em;
+  color: #fbfbfb;
+  flex-shrink: 0;
+}
+
+.header.home {
+  position: absolute;
+  top: 32;
+  left: 0;
+  width: 100%;
+  z-index: 10;
+  background: transparent;
+  padding: 32px 64px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.buttonContainer {
+  display: flex;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.link {
+  position: relative;
+}
+
+.active::after {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 6px;
+  height: 6px;
+  background: #ffff;
+  border-radius: 50%;
+}
+
+.header.default .registerButton{
+  border: 1px solid rgba(251, 251, 251, 0.4);
+}
