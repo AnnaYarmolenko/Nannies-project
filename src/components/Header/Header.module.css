@@ -96,6 +96,21 @@
   border-radius: 50%;
 }
 
-.header.default .registerButton{
+.header.default .registerButton {
   border: 1px solid rgba(251, 251, 251, 0.4);
+}
+
+.userContainer {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-right: 16px;
+}
+
+.userName {
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 111%;
+  letter-spacing: -0.01em;
+  color: #fbfbfb;
 }

@@ -48,6 +48,8 @@ input {
 
 .passwordField {
   position: relative;
+  display: flex;
+  align-items: center;
 }
 
 .passwordField button {

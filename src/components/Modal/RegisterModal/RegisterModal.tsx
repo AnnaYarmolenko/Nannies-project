@@ -6,6 +6,7 @@ import { registerSchema } from '@/schemas/modals.schema';
 import { Button } from '@/components/Button/Button';
 import styles from './RegisterModal.module.css';
 import EyeOff from '@/assets/eye-off.svg?react';
+import { registerUser } from '@/services/firebase/auth';
 
 interface RegisterModalProps {
   onClose: () => void;
@@ -26,8 +27,20 @@ export function RegisterModal({ onClose }: RegisterModalProps) {
     resolver: yupResolver(registerSchema),
   });
 
-  const onSubmit = (data: RegisterModalData) => {
-    console.log(data);
+  const [loading, setLoading] = useState(false);
+
+  const onSubmit = async (data: RegisterModalData) => {
+    try {
+      setLoading(true);
+      await registerUser({
+        name: data.name,
+        email: data.email,
+        password: data.password,
+      });
+      onClose();
+    } finally {
+      setLoading(false);
+    }
   };
 
   const [showPassword, setShowPassword] = useState(false);
@@ -73,8 +86,8 @@ export function RegisterModal({ onClose }: RegisterModalProps) {
           </div>
         </div>
 
-        <Button type="submit" className={styles.button}>
-          Sign Up
+        <Button type="submit" className={styles.button} disabled={loading}>
+          {loading ? 'Loading...' : 'Sign Up'}
         </Button>
       </form>
     </Modal>

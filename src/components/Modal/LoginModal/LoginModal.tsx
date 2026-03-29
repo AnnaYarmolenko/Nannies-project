@@ -6,6 +6,7 @@ import Modal from '../Modal';
 import { Button } from '@/components/Button/Button';
 import styles from './LoginModal.module.css';
 import EyeOff from '@/assets/eye-off.svg?react';
+import { loginUser } from '@/services/firebase/auth';
 
 interface LoginModalProps {
   onClose: () => void;
@@ -24,8 +25,17 @@ export function LoginModal({ onClose }: LoginModalProps) {
   } = useForm<LoginModalData>({
     resolver: yupResolver(loginSchema),
   });
-  const onSubmit = (data: LoginModalData) => {
-    console.log(data);
+
+  const [loading, setLoading] = useState(false);
+
+  const onSubmit = async (data: LoginModalData) => {
+    try {
+      setLoading(true);
+      await loginUser({ email: data.email, password: data.password });
+      onClose();
+    } finally {
+      setLoading(false);
+    }
   };
   const [showPassword, setShowPassword] = useState(false);
 
@@ -63,8 +73,8 @@ export function LoginModal({ onClose }: LoginModalProps) {
           </div>
         </div>
 
-        <Button type="submit" className={styles.button}>
-          Log In
+        <Button type="submit" className={styles.button} disabled={loading}>
+          {loading ? 'Loading...' : 'Log In'}
         </Button>
       </form>
     </Modal>
